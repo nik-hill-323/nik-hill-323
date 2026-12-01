@@ -1,28 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
 <rect width="900" height="230" rx="14" fill="#0d1117"/>
-<text x="28" y="36" font-size="13" fill="#8b949e">$ github stats · last 12 months · updated 2026-11-30</text>
-<text x="28" y="78" font-size="22" font-weight="700" fill="#e6edf3">194</text>
+<text x="28" y="36" font-size="13" fill="#8b949e">$ github stats · last 12 months · updated 2026-12-01</text>
+<text x="28" y="78" font-size="22" font-weight="700" fill="#e6edf3">223</text>
 <text x="110" y="78" font-size="13" fill="#8b949e">contributions</text>
-<text x="28" y="108" font-size="22" font-weight="700" fill="#e6edf3">101</text>
+<text x="28" y="108" font-size="22" font-weight="700" fill="#e6edf3">114</text>
 <text x="110" y="108" font-size="13" fill="#8b949e">commits</text>
 <text x="28" y="138" font-size="22" font-weight="700" fill="#e6edf3">17</text>
 <text x="110" y="138" font-size="13" fill="#8b949e">public repos</text>
 <text x="28" y="168" font-size="22" font-weight="700" fill="#e6edf3">0</text>
 <text x="110" y="168" font-size="13" fill="#8b949e">stars</text>
-<text x="28" y="198" font-size="22" font-weight="700" fill="#e6edf3">0</text>
+<text x="28" y="198" font-size="22" font-weight="700" fill="#e6edf3">2</text>
 <text x="110" y="198" font-size="13" fill="#8b949e">day streak</text>
 <text x="300" y="66" font-size="13" fill="#8b949e">languages, by bytes in public repos</text>
 <text x="300" y="95" font-size="13" fill="#e6edf3">Python</text>
 <rect x="420" y="84" width="160" height="12" rx="6" fill="#21262d"/>
-<rect x="420" y="84" width="132" height="12" rx="6" fill="#3572A5"/>
-<text x="590" y="95" font-size="12" fill="#8b949e">83%</text>
+<rect x="420" y="84" width="131" height="12" rx="6" fill="#3572A5"/>
+<text x="590" y="95" font-size="12" fill="#8b949e">82%</text>
 <text x="300" y="119" font-size="13" fill="#e6edf3">TeX</text>
 <rect x="420" y="108" width="160" height="12" rx="6" fill="#21262d"/>
-<rect x="420" y="108" width="13" height="12" rx="6" fill="#3D6117"/>
-<text x="590" y="119" font-size="12" fill="#8b949e">8%</text>
+<rect x="420" y="108" width="14" height="12" rx="6" fill="#3D6117"/>
+<text x="590" y="119" font-size="12" fill="#8b949e">9%</text>
 <text x="300" y="143" font-size="13" fill="#e6edf3">TypeScript</text>
 <rect x="420" y="132" width="160" height="12" rx="6" fill="#21262d"/>
-<rect x="420" y="132" width="7" height="12" rx="6" fill="#3178c6"/>
+<rect x="420" y="132" width="6" height="12" rx="6" fill="#3178c6"/>
 <text x="590" y="143" font-size="12" fill="#8b949e">4%</text>
 <text x="300" y="167" font-size="13" fill="#e6edf3">Shell</text>
 <rect x="420" y="156" width="160" height="12" rx="6" fill="#21262d"/>
@@ -61,7 +61,7 @@
 <rect x="849" y="177" width="8" height="23" rx="2" fill="#3fb950"/>
 <rect x="858" y="184" width="8" height="16" rx="2" fill="#3fb950"/>
 <rect x="867" y="174" width="8" height="26" rx="2" fill="#3fb950"/>
-<rect x="876" y="120" width="8" height="80" rx="2" fill="#3fb950"/>
-<rect x="885" y="198" width="8" height="2" rx="2" fill="#21262d"/>
+<rect x="876" y="124" width="8" height="76" rx="2" fill="#3fb950"/>
+<rect x="885" y="100" width="8" height="100" rx="2" fill="#3fb950"/>
 <text x="660" y="220" font-size="11" fill="#8b949e">peak week: 30</text>
 </svg>
